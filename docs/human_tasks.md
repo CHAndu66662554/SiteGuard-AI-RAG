@@ -1,0 +1,8 @@
+# Remaining human evaluation
+
+1. Obtain the panel-assigned list of 150 accidents. Resolve ambiguous source IDs to `record_key` before placing those records in the evaluation set. The current primary and independent UI queues use development templates. The panel import endpoint writes a separate file, and the primary queue still needs to be wired to that approved set before final collection.
+2. Have the primary reviewer annotate cause, activity, equipment and missing safety control from the narratives while blind to both prediction methods. Have a separate human independently annotate a fixed, matching 50-record subset. The development 50-record queue does not establish final reviewer agreement.
+3. Complete blind human relevance ratings for the 20 retrieval queries. Use the candidate narratives and record each grade. Choose the retrieval implementation being evaluated and retain its original rankings.
+4. Validate the final scoring pipeline before publishing results. The existing extraction script is a starting point and needs the baseline and repaired-output comparisons. The existing retrieval script still needs a deterministic join to the actual query IDs and graded rankings before its output can serve as assignment evidence.
+5. Complete the error analysis, coded-field comparison and final evaluation tables. Any AI-assisted draft annotations or relevance suggestions need their own provenance, separate from blind human judgments.
+6. Update the submission with verified results once the final evaluation and reviewer artifact delivery arrangements are complete. The current presentation reports the operational results and marks human evaluation as pending.

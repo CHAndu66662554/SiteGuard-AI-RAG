@@ -1,0 +1,40 @@
+# Assignment compliance checklist
+
+- [x] Case 5 dataset downloaded and schema inspected
+- [x] Narrative, ID and coded outcome fields identified
+- [x] Cause taxonomy and annotation guide created
+- [x] Provisional 150 and independent 50 templates created
+- [x] Deterministic traditional extraction baseline created
+- [x] Open-weight extraction interface and JSON validation created
+- [x] Checkpointed Kaggle extraction notebook created
+- [x] Hybrid sparse/dense-style retrieval and quote validation created
+- [x] Analytics tables and limitations documented
+- [x] FastAPI assessment and annotation-progress endpoints created
+- [x] Lightweight frontend assessment view created
+- [x] Docker Compose configuration created
+- [x] Automated core tests created
+- [x] Duplicate-ID integrity investigation and record-key preservation
+- [x] Expanded API, retrieval, JSON and annotation-isolation tests
+- [x] Live backend and frontend proxy verification
+- [x] Private Kaggle smoke test executed on Tesla T4
+- [ ] Genuine Qwen2.5-3B model smoke test completed; Kaggle job is queued
+- [x] Genuine Qwen2.5-3B 10-record smoke test completed
+- [x] Genuine Qwen2.5-3B 100-record benchmark completed
+- [x] Full master run finalized and artifacts recovered through Kaggle CLI
+- [x] 4,823 genuine predictions validated; 24 explicit failures preserved for targeted retry
+- [x] Recovered genuine LLM artifacts integrated into the API
+- [x] Primary and independent annotation UI workflows
+- [x] Panel ID import, annotation export and retrieval judgment endpoints
+- [x] Failure repair and explicit unresolved-failure tracking
+- [x] Phase 4 frontend build and API workflow tests
+- [x] Premium shared-sidebar UI redesign
+- [x] Dynamic analytics endpoints and analytics view
+- [x] Evidence-abstention behavior for unrelated assessment input
+- [x] Query-dependent pooled retrieval evaluation controls
+- [x] Query 19 retrieval regression verification
+- [ ] Panel-assigned 150 records received
+- [ ] Human 150 annotations completed
+- [ ] Independent 50 annotations completed
+- [ ] 20 retrieval judgments completed
+- [ ] Final extraction and retrieval metrics available
+- [ ] Docker build/runtime verified when Docker is installed
